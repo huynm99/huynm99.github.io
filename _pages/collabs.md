@@ -28,6 +28,7 @@ redirect_from:
 - [Xing Han](https://aaronhan223.github.io/) - Postdoctoral Fellow, Department of Computer Science, Johns Hopkins University.
 - [TrungTin Nguyen](https://trung-tinnguyen.github.io/) - Postdoctoral Research Fellow / Lecturer, School of Mathematical Sciences, Queensland University of Technology.
 - [Duy M. H. Nguyen](https://scholar.google.com/citations?user=_NIyeykAAAAJ&hl=en) - Ph.D. student, Machine Learning and Simulation Lab, University of Stuttgart.
+- [Dung Le](https://quangdung0110.github.io/) - Ph.D. student, Department of Statistics and Data Science, The University of Texas at Austin.
 - [Pedram Akbarian](https://pedakb.github.io/) - Ph.D. student, Department of Electrical and Computer Engineering, The University of Texas at Austin.
 - [Fanqi Yan](https://www.linkedin.com/in/fanqi-yan-421aa32ab) - Ph.D. student, Department of Computer Science, The University of Texas at Austin.
 - [Khang Le](https://lntk.github.io/) - Ph.D. student, Department of Electrical and Computer Engineering, The University of Texas at Austin.
