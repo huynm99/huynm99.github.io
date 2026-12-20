@@ -75,10 +75,10 @@ redirect_from:
 ### Self-attention Theory
 
 - [A Statistical Theory of Gated Attention through the Lens of Hierarchical Mixture of Experts](https://arxiv.org/abs/2602.01468). NeurIPS, 2026 <br/>
-*Viet Nguyen\*, Tuan Minh Pham\*, Thinh Cao\*, __Huy Nguyen__, Nhat Ho\*\*, Alessandro Rinaldo\** *<br/>
+*Viet Nguyen\*, Tuan Minh Pham\*, Thinh Cao\*, Tan Dinh, __Huy Nguyen__, Nhat Ho\*\*, Alessandro Rinaldo\** *<br/>
 
 - [Sigmoid Self-Attention has Lower Sample Complexity than Softmax Self-Attention: A Mixture-of-Experts Perspective
-](https://www.arxiv.org/abs/2502.00281). Under review <br/>
+](https://www.arxiv.org/abs/2502.00281). Journal of Machine Learning Research, 2027 <br/>
 *__Huy Nguyen\*__, Fanqi Yan\*, Pedram Akbarian, Nhat Ho\*\*, Alessandro Rinaldo\** *<br/>
 
 ### Broader Statistical Foundation
@@ -164,6 +164,11 @@ redirect_from:
 <details markdown="1">
 <summary><strong>Show all publications by year</strong></summary>
 
+### 2027
+
+- [Sigmoid Self-Attention has Lower Sample Complexity than Softmax Self-Attention: A Mixture-of-Experts Perspective](https://www.arxiv.org/abs/2502.00281). *Journal of Machine Learning Research, 2027* <br/>
+  <b>Huy Nguyen\*</b>, Fanqi Yan\*, Pedram Akbarian, Nhat Ho\*\*, Alessandro Rinaldo\*\*
+
 ### 2026
 
 #### Publications
@@ -172,7 +177,7 @@ redirect_from:
   <b>Huy Nguyen</b>, Nhat Ho\*\*, Alessandro Rinaldo\*\*
 
 - [A Statistical Theory of Gated Attention through the Lens of Hierarchical Mixture of Experts](https://arxiv.org/abs/2602.01468). *Advances in NeurIPS, 2026* <br/>
-  Viet Nguyen\*, Tuan Minh Pham\*, Thinh Cao\*, <b>Huy Nguyen</b>, Nhat Ho\*\*, Alessandro Rinaldo\*\*
+  Viet Nguyen\*, Tuan Minh Pham\*, Thinh Cao\*, Tan Dinh, <b>Huy Nguyen</b>, Nhat Ho\*\*, Alessandro Rinaldo\*\*
 
 - [One-Prompt Strikes Back: Sparse Mixture of Experts for Prompt-based Continual Learning](https://arxiv.org/pdf/2509.24483). *Proceedings of the ICLR, 2026* <br/>
   Minh Le, Bao-Ngoc Dao, <b>Huy Nguyen</b>, Quyen Tran, Anh Nguyen Nhat Ho
@@ -237,9 +242,6 @@ redirect_from:
 
 - [On DeepSeekMoE: Statistical Benefits of Shared Experts and Normalized Sigmoid Gating](https://arxiv.org/abs/2505.10860). *Under review*. <br/>
   <b>Huy Nguyen</b>, Thong T. Doan, Quang Pham, Nghi D. Q. Bui, Nhat Ho\*\*, Alessandro Rinaldo\*\*
-
-- [Sigmoid Self-Attention has Lower Sample Complexity than Softmax Self-Attention: A Mixture-of-Experts Perspective](https://www.arxiv.org/abs/2502.00281). *Under review* <br/>
-  <b>Huy Nguyen\*</b>, Fanqi Yan\*, Pedram Akbarian, Nhat Ho\*\*, Alessandro Rinaldo\*\*
 
 - [Hypernetwork-Driven Low-Rank Adaptation Across Attention Heads](https://arxiv.org/abs/2510.04295v2). *Under review* <br/>
   Nghiem T. Diep\*, Dung Le\*, Tuan Truong\*, Tan Dinh, <b>Huy Nguyen</b>, Nhat Ho
@@ -334,20 +336,17 @@ redirect_from:
 
 ## Journal Submissions
 
-**[JS.9]** [When Does Sparse Routing Help? The Geometry of Expert Separation in Mixture of Experts](https://arxiv.org/abs/2611.01602). *arXiv preprint, 2026*. <br/>
+**[JS.8]** [When Does Sparse Routing Help? The Geometry of Expert Separation in Mixture of Experts](https://arxiv.org/abs/2611.01602). *arXiv preprint, 2026*. <br/>
 <b>Huy Nguyen</b>, Dung Le, Alessandro Rinaldo, Nhat Ho
 
-**[JS.8]** [On the Geometry of Separation in Finite Gaussian Mixtures](https://arxiv.org/abs/2606.16179). *Under review*. <br/>
+**[JS.7]** [On the Geometry of Separation in Finite Gaussian Mixtures](https://arxiv.org/abs/2606.16179). *Under review*. <br/>
 <b>Huy Nguyen\*</b>, Dung Le\*, Alessandro Rinaldo, Nhat Ho
 
-**[JS.7]** [Characterizing Heterogeneous Rates in Finite Mixture Estimation via Partial Optimal Transport](https://arxiv.org/abs/2609.16622). *Under review*. <br/>
+**[JS.6]** [Characterizing Heterogeneous Rates in Finite Mixture Estimation via Partial Optimal Transport](https://arxiv.org/abs/2609.16622). *Under review*. <br/>
 Dung Le\*, <b>Huy Nguyen\*</b>, Trang Pham, Alessandro Rinaldo, Nhat Ho
 
-**[JS.6]** [On DeepSeekMoE: Statistical Benefits of Shared Experts and Normalized Sigmoid Gating](https://arxiv.org/abs/2505.10860). *Under review*. <br/>
+**[JS.5]** [On DeepSeekMoE: Statistical Benefits of Shared Experts and Normalized Sigmoid Gating](https://arxiv.org/abs/2505.10860). *Under review*. <br/>
 <b>Huy Nguyen</b>, Thong T. Doan, Quang Pham, Nghi D. Q. Bui, Nhat Ho\*\*, Alessandro Rinaldo\*\*
-
-**[JS.5]** [Sigmoid Self-Attention has Lower Sample Complexity than Softmax Self-Attention: A Mixture-of-Experts Perspective](https://www.arxiv.org/abs/2502.00281). *Under review* <br/>
-<b>Huy Nguyen\*</b>, Fanqi Yan\*, Pedram Akbarian, Nhat Ho\*\*, Alessandro Rinaldo\*\*
 
 **[JS.4]** [On Expert Estimation in Hierarchical Mixture of Experts: Beyond Softmax Gating Functions](https://arxiv.org/pdf/2410.02935) *Under review*. <br/>
 <b>Huy Nguyen\*</b>, Xing Han\*, Carl William Harris, Suchi Saria\*\*, Nhat Ho\*\*
@@ -383,6 +382,9 @@ Nam V. Nguyen, <b>Huy Nguyen</b>, Quang Pham, Van Nguyen, Savitha Ramasamy, Nhat
 
 ## Journal Publications
 
+**[J.3]** [Sigmoid Self-Attention has Lower Sample Complexity than Softmax Self-Attention: A Mixture-of-Experts Perspective](https://www.arxiv.org/abs/2502.00281). *Journal of Machine Learning Research, 2027* <br/>
+<b>Huy Nguyen\*</b>, Fanqi Yan\*, Pedram Akbarian, Nhat Ho\*\*, Alessandro Rinaldo\*\*
+
 **[J.2]** [Convergence Rates for Softmax Gating Mixture of Experts](https://ieeexplore.ieee.org/document/11311504). *IEEE Transactions on Information Theory 72(2), 1276-1304, 2026*. <br/>
 <b>Huy Nguyen</b>, Nhat Ho\*\*, Alessandro Rinaldo\*\*
 
@@ -391,8 +393,8 @@ Thu Nguyen, Duy H. M. Nguyen, <b>Huy Nguyen</b>, Binh T. Nguyen, Bruce A. Wade.
 
 ## Conference Publications
 
-**[CS.25]** [A Statistical Theory of Gated Attention through the Lens of Hierarchical Mixture of Experts](https://arxiv.org/abs/2602.01468). *Advances in NeurIPS, 2026* <br/>
-Viet Nguyen\*, Tuan Minh Pham\*, Thinh Cao\*, <b>Huy Nguyen</b>, Nhat Ho\*\*, Alessandro Rinaldo\*\*
+**[C.25]** [A Statistical Theory of Gated Attention through the Lens of Hierarchical Mixture of Experts](https://arxiv.org/abs/2602.01468). *Advances in NeurIPS, 2026* <br/>
+Viet Nguyen\*, Tuan Minh Pham\*, Thinh Cao\*, Tan Dinh, <b>Huy Nguyen</b>, Nhat Ho\*\*, Alessandro Rinaldo\*\*
 
 **[C.24]** [One-Prompt Strikes Back: Sparse Mixture of Experts for Prompt-based Continual Learning](https://arxiv.org/pdf/2509.24483). *Proceedings of the ICLR, 2026* <br/>
 Minh Le, Bao-Ngoc Dao, <b>Huy Nguyen</b>, Quyen Tran, Anh Nguyen Nhat Ho
