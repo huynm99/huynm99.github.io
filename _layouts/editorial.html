@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="{{ site.locale | default: 'en' }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  {% include seo.html %}
+  <link rel="alternate" type="application/atom+xml" href="{{ '/feed.xml' | relative_url }}" title="{{ site.title | escape }} Feed">
+  <link rel="icon" href="{{ '/assets/favicon/favicon.ico' | relative_url }}">
+  <link rel="apple-touch-icon" href="{{ '/assets/favicon/apple-touch-icon.png' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/assets/css/editorial.css' | relative_url }}">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="mast wrap">
+    <a class="brand" href="{{ '/' | relative_url }}" aria-label="{{ site.author.name | escape }} home">
+      <svg viewBox="0 0 56 27" width="56" height="27" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+        <path d="M1 24C14 24 12 3 21 3S29 24 43 24"/>
+        <path d="M13 24C27 24 25 8 35 8S42 24 55 24" opacity=".62"/>
+      </svg>
+      {% unless page.url == '/' %}<span>{{ site.author.name }}</span>{% endunless %}
+    </a>
+    <nav aria-label="Main navigation">
+      {% for item in site.data.navigation.main %}
+        <a href="{{ item.url | relative_url }}"{% if page.url == item.url %} aria-current="page"{% endif %}>{{ item.title | escape }}</a>
+      {% endfor %}
+    </nav>
+  </header>
+  <main id="main" class="wrap {{ page.editorial_class }}">
+    {% if page.url == '/' %}
+    <section class="hero" aria-labelledby="profile-name">
+      <div class="identity">
+        <h1 id="profile-name">{{ site.author.name }}</h1>
+        <p class="position">{{ page.position }} <span>·</span> <a href="https://www.utexas.edu/">UT Austin</a></p>
+      </div>
+      <img class="portrait" src="{{ site.author.avatar | prepend: '/images/' | relative_url }}" alt="{{ site.author.name | escape }}" width="464" height="472" fetchpriority="high">
+      <p class="lead">{{ page.intro | escape }}</p>
+      <div class="contacts">
+        <a href="mailto:{{ site.author.email }}">Email</a>
+        <a href="{{ site.author.googlescholar | escape }}">Google Scholar</a>
+        <a href="https://www.linkedin.com/in/{{ site.author.linkedin }}/">LinkedIn</a>
+        <a href="https://twitter.com/{{ site.author.twitter | remove: '@' }}">Twitter</a>
+      </div>
+    </section>
+    {% else %}
