@@ -1,4 +1,6 @@
 ---
+layout: editorial
+editorial_class: papers
 permalink: /articles/
 title: "Publications"
 excerpt: "Publications"
@@ -12,7 +14,7 @@ redirect_from:
 
 (*) denotes equal contribution, (**) denotes co-last authors
 
-## Full Publication List by Themes
+## Publications by Research Theme
 
 <details markdown="1">
 <summary><strong>Show all publications</strong></summary>
@@ -69,9 +71,6 @@ redirect_from:
 - [On Parameter Estimation in Deviated Gaussian Mixture of Experts](https://arxiv.org/abs/2402.05220). AISTATS, 2024 <br/>
 *__Huy Nguyen__, Khai Nguyen, Nhat Ho*<br/>
 
-- [Improving Minimax Estimation Rates for Contaminated Mixture of Multinomial Logistic Experts via Expert Heterogeneity](https://arxiv.org/abs/2602.00939). Under review, 2026 <br/>
-*Fanqi Yan\*, Dung Le\*, Trang Pham, __Huy Nguyen__, Nhat Ho*<br/>
-
 ### Self-attention Theory
 
 - [A Statistical Theory of Gated Attention through the Lens of Hierarchical Mixture of Experts](https://arxiv.org/abs/2602.01468). NeurIPS, 2026 <br/>
@@ -82,6 +81,9 @@ redirect_from:
 *__Huy Nguyen\*__, Fanqi Yan\*, Pedram Akbarian, Nhat Ho\*\*, Alessandro Rinaldo\** *<br/>
 
 ### Broader Statistical Foundation
+
+- [Separation-Dependent Minimax Rates for Finite Location-Scale Gaussian Mixtures](https://arxiv.org/abs/2612.46005). *Under review*. <br/>
+<b>Huy Nguyen</b>, Dung Le, Alessandro Rinaldo, Nhat Ho
 
 - [On the Geometry of Separation in Finite Gaussian Mixtures](https://arxiv.org/abs/2606.16179). Under review, 2026 <br/>
 *__Huy Nguyen\*__, Dung Le\*, Alessandro Rinaldo, Nhat Ho*<br/>
@@ -134,12 +136,6 @@ redirect_from:
 - [RepLoRA: Reparameterizing Low-rank Adaptation via the Perspective of Mixture of Experts](https://arxiv.org/abs/2502.03044). ICML, 2025 <br/>
 *Tuan Truong\*, Chau Nguyen\*, __Huy Nguyen\*__, Minh Le, Trung Le, Nhat Ho*<br/>
 
-- [Hypernetwork-Driven Low-Rank Adaptation Across Attention Heads](http://arxiv.org/abs/2510.04295v2). *Under review* <br/>
-*Nghiem T. Diep\*, Dung Le\*, Tuan Truong\*, Tan Dinh, __Huy Nguyen__, Nhat Ho*<br/>
-
-- [Improving Weight-Decomposed Low-rank Adaptation with Shared Auxiliary Networks](https://arxiv.org/abs/2510.04331). *Under review* <br/>
-*Nghiem T. Diep\*, Hien Dang\*, Tuan Truong\*, Tan Dinh, __Huy Nguyen__, Nhat Ho*<br/>
-
 ## IV - Optimal Transport
 
 - [Entropic Gromov-Wasserstein between Gaussian Distributions](https://arxiv.org/abs/2108.10961). ICML, 2022 <br/>
@@ -159,7 +155,7 @@ redirect_from:
 
 </details>
 
-## Full Publication List by Year
+## Publications by Year
 
 <details markdown="1">
 <summary><strong>Show all publications by year</strong></summary>
@@ -187,6 +183,9 @@ redirect_from:
 
 #### Preprints
 
+- [Separation-Dependent Minimax Rates for Finite Location-Scale Gaussian Mixtures](https://arxiv.org/abs/2612.46005). *Under review*. <br/>
+  <b>Huy Nguyen</b>, Dung Le, Alessandro Rinaldo, Nhat Ho
+
 - [When Does Sparse Routing Help? The Geometry of Expert Separation in Mixture of Experts](https://arxiv.org/abs/2611.01602). *arXiv preprint, 2026*. <br/>
   <b>Huy Nguyen</b>, Dung Le, Alessandro Rinaldo, Nhat Ho
 
@@ -207,9 +206,6 @@ redirect_from:
 
 - [Rethinking Multinomial Logistic Mixture of Experts with Sigmoid Gating Function](https://arxiv.org/abs/2602.01466). *Under review* <br/>
   Tuan Minh Pham\*, Thinh Cao\*, Viet Nguyen\*, <b>Huy Nguyen</b>, Nhat Ho\*\*, Alessandro Rinaldo\*\*
-
-- [Improving Minimax Estimation Rates for Contaminated Mixture of Multinomial Logistic Experts via Expert Heterogeneity](https://arxiv.org/abs/2602.00939). *Under review* <br/>
-  Fanqi Yan\*, Dung Le\*, Trang Pham, <b>Huy Nguyen</b>, Nhat Ho
 
 #### Books
 
@@ -242,12 +238,6 @@ redirect_from:
 
 - [On DeepSeekMoE: Statistical Benefits of Shared Experts and Normalized Sigmoid Gating](https://arxiv.org/abs/2505.10860). *Under review*. <br/>
   <b>Huy Nguyen</b>, Thong T. Doan, Quang Pham, Nghi D. Q. Bui, Nhat Ho\*\*, Alessandro Rinaldo\*\*
-
-- [Hypernetwork-Driven Low-Rank Adaptation Across Attention Heads](https://arxiv.org/abs/2510.04295v2). *Under review* <br/>
-  Nghiem T. Diep\*, Dung Le\*, Tuan Truong\*, Tan Dinh, <b>Huy Nguyen</b>, Nhat Ho
-
-- [Improving Weight-Decomposed Low-rank Adaptation with Shared Auxiliary Networks](https://arxiv.org/abs/2510.04331). *Under review* <br/>
-  Nghiem T. Diep\*, Hien Dang\*, Tuan Truong\*, Tan Dinh, <b>Huy Nguyen</b>, Nhat Ho
 
 - [CompeteSMoE -- Statistically Guaranteed Mixture of Experts Training via Competition](https://arxiv.org/pdf/2505.13380.pdf). *Under review*. <br/>
   Nam V. Nguyen, <b>Huy Nguyen</b>, Quang Pham, Van Nguyen, Savitha Ramasamy, Nhat Ho
@@ -329,12 +319,15 @@ redirect_from:
 
 </details>
 
-## Full Publication List by Type
+## Publications by Type
 
 <details markdown="1">
 <summary><strong>Show all publications</strong></summary>
 
 ## Journal Submissions
+
+**[JS.9]** [Separation-Dependent Minimax Rates for Finite Location-Scale Gaussian Mixtures](https://arxiv.org/abs/2612.46005). *Under review*. <br/>
+<b>Huy Nguyen</b>, Dung Le, Alessandro Rinaldo, Nhat Ho
 
 **[JS.8]** [When Does Sparse Routing Help? The Geometry of Expert Separation in Mixture of Experts](https://arxiv.org/abs/2611.01602). *arXiv preprint, 2026*. <br/>
 <b>Huy Nguyen</b>, Dung Le, Alessandro Rinaldo, Nhat Ho
@@ -362,20 +355,11 @@ Nicola Bariletto\*, <b>Huy Nguyen\*</b>, Nhat Ho\*\*, Alessandro Rinaldo\*\*
 
 ## Conference Submissions
 
-**[CS.6]** [Sparsity Saves Compute, Not Samples: Oracle Inequalities for Dense and Sparse Mixture of Experts](https://arxiv.org/abs/2610.15039). Under review, 2026 <br/>
+**[CS.3]** [Sparsity Saves Compute, Not Samples: Oracle Inequalities for Dense and Sparse Mixture of Experts](https://arxiv.org/abs/2610.15039). Under review, 2026 <br/>
 *Sagar Ghosh, __Huy Nguyen__, Alessandro Rinaldo*<br/>
 
-**[CS.5]** [Rethinking Multinomial Logistic Mixture of Experts with Sigmoid Gating Function](https://arxiv.org/abs/2602.01466). *Under review* <br/>
+**[CS.2]** [Rethinking Multinomial Logistic Mixture of Experts with Sigmoid Gating Function](https://arxiv.org/abs/2602.01466). *Under review* <br/>
 Tuan Minh Pham\*, Thinh Cao\*, Viet Nguyen\*, <b>Huy Nguyen</b>, Nhat Ho\*\*, Alessandro Rinaldo\*\*
-
-**[CS.4]** [Improving Minimax Estimation Rates for Contaminated Mixture of Multinomial Logistic Experts via Expert Heterogeneity](https://arxiv.org/abs/2602.00939). *Under review* <br/>
-Fanqi Yan\*, Dung Le\*, Trang Pham, <b>Huy Nguyen</b>, Nhat Ho
-
-**[CS.3]** [Hypernetwork-Driven Low-Rank Adaptation Across Attention Heads](https://arxiv.org/abs/2510.04295v2). *Under review* <br/>
-Nghiem T. Diep\*, Dung Le\*, Tuan Truong\*, Tan Dinh, <b>Huy Nguyen</b>, Nhat Ho
-
-**[CS.2]** [Improving Weight-Decomposed Low-rank Adaptation with Shared Auxiliary Networks](https://arxiv.org/abs/2510.04331). *Under review* <br/>
-Nghiem T. Diep\*, Hien Dang\*, Tuan Truong\*, Tan Dinh, <b>Huy Nguyen</b>, Nhat Ho
 
 **[CS.1]** [CompeteSMoE -- Statistically Guaranteed Mixture of Experts Training via Competition](https://arxiv.org/pdf/2505.13380.pdf). *Under review*. <br/>
 Nam V. Nguyen, <b>Huy Nguyen</b>, Quang Pham, Van Nguyen, Savitha Ramasamy, Nhat Ho
@@ -474,4 +458,3 @@ Khai Nguyen, Tongzheng Ren, <b>Huy Nguyen</b>, Litu Rout, Tan Nguyen, Nhat Ho
 
 **[B.1]** [Handbook of Bayesian Deep Learning](https://inria.hal.science/hal-05734505/).  
 *BayesAI Consortium*. CRC Press, 2026 (forthcoming).
-
