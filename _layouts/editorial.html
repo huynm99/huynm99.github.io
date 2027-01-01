@@ -7,7 +7,7 @@
   <link rel="alternate" type="application/atom+xml" href="{{ '/feed.xml' | relative_url }}" title="{{ site.title | escape }} Feed">
   <link rel="icon" href="{{ '/assets/favicon/favicon.ico' | relative_url }}">
   <link rel="apple-touch-icon" href="{{ '/assets/favicon/apple-touch-icon.png' | relative_url }}">
-  <link rel="stylesheet" href="{{ '/assets/css/editorial.css' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/assets/css/editorial.css' | relative_url }}?v={{ site.time | date: '%s' }}">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -33,7 +33,7 @@
         <p class="position">{{ page.position }} <span>·</span> <a href="https://www.utexas.edu/">UT Austin</a></p>
       </div>
       <img class="portrait" src="{{ site.author.avatar | prepend: '/images/' | relative_url }}" alt="{{ site.author.name | escape }}" width="464" height="472" fetchpriority="high">
-      <p class="lead">{{ page.intro | escape }}</p>
+      <div class="lead">{{ page.intro | markdownify }}</div>
       <div class="contacts">
         <a href="mailto:{{ site.author.email }}">Email</a>
         <a href="{{ site.author.googlescholar | escape }}">Google Scholar</a>
