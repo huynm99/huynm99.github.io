@@ -47,7 +47,6 @@ intro: "I study how the design of AI models affects how much data they need to l
 
 <div class="section-body" markdown="1">
 
-I am **Huy Nguyen**, a final-year Ph.D. candidate in Statistics at [The University of Texas at Austin](https://stat.utexas.edu/), where I am fortunate enough to be advised by Prof. [Nhat Ho](https://nhatptnk8912.github.io/) and Prof. [Alessandro Rinaldo](https://arinaldo.github.io/).
 
 My research develops **statistical foundations for modern AI**, with a particular focus on **mixture-of-experts (MoE), multimodal learning, and efficient adaptation of large-scale models**, which is organized around three closely connected themes:
 
