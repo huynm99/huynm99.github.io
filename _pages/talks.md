@@ -1,5 +1,6 @@
 ---
-layout: archive
+layout: editorial
+editorial_class: talks
 title: "Talks"
 permalink: /talks/
 author_profile: true
