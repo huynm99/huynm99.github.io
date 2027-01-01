@@ -46,17 +46,7 @@
     {% endif %}
     {{ content }}
   </main>
-  <footer class="wrap tail">
-    <div class="affiliation">
-      <div>{{ site.author.bio | remove: " style='color: black;'" }}</div>
-      <div>{{ site.author.location }}</div>
-    </div>
-    <div class="footlinks">
-      <a href="mailto:{{ site.author.email }}">{{ site.author.email }}</a>
-      <a href="https://twitter.com/{{ site.twitter.username | remove: '@' }}">{{ site.twitter.username }}</a>
-      <a href="{{ '/sitemap/' | relative_url }}">Sitemap</a>
-      <a href="{{ '/feed.xml' | relative_url }}">Feed</a>
-    </div>
+    <footer class="wrap tail">
     <div class="credits">&copy; {{ site.time | date: '%Y' }} {{ site.name }}. Powered by <a href="https://jekyllrb.com/">Jekyll</a> &amp; <a href="https://mademistakes.com/work/minimal-mistakes-jekyll-theme/">Minimal Mistakes</a>.</div>
   </footer>
   {% include analytics.html %}
