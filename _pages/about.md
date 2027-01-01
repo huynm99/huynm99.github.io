@@ -9,7 +9,7 @@ redirect_from:
   - "/wordpress/"
   - "/wordpress/index.html"
 position: "Ph.D. candidate in Statistics"
-intro: "I study how the design of AI models affects how much data they need to learn. My work focuses on mixture-of-experts models, multimodal learning, and efficient fine-tuning."
+intro: "I am **Huy Nguyen**, a final-year Ph.D. candidate in Statistics at [The University of Texas at Austin](https://stat.utexas.edu/), where I am fortunate enough to be advised by Prof. [Nhat Ho](https://nhatptnk8912.github.io/) and Prof. [Alessandro Rinaldo](https://arinaldo.github.io/)."
 ---
 
 {% include base_path %}
