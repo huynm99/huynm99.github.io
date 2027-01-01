@@ -1,4 +1,6 @@
 ---
+layout: editorial
+editorial_class: people
 permalink: /collabs/
 title: "Collaborators"
 excerpt: "Collaborators"
